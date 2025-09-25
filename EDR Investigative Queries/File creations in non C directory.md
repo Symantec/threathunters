@@ -1,5 +1,4 @@
 # File creations in non C:\ directory
-
 ## EDR CDM [Cloud Console queries]
 
 ```
